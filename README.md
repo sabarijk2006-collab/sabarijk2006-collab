@@ -5,7 +5,7 @@
 
 ### 🤖 ASPIRING GENERATIVE AI DEVELOPER
 
-<img src="https://github.com/Vinoth-data-engineering/Vinoth-data-engineering/blob/main/profile%20banner.png" width="100%" alt="Vinoth Gen AI Developer Banner">
+<img src="https://github.com/sabarijk2006-collab/sabarijk2006-collab/blob/main/Sabari%E2%80%99s%20Neon%20AI%20Blueprint.png" width="100%" alt="Vinoth Gen AI Developer Banner">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Generative+AI+Developer;Python+%7C+LLMs+%7C+LangChain;Building+AI-Powered+Applications;Exploring+RAG+%26+AI+Agents;Turning+Ideas+Into+Intelligent+Solutions" />
 
